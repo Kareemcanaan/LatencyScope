@@ -70,9 +70,14 @@
   - **Property 7: Disabled tracing performs no operations**
   - **Validates: Requirements 1.5, 1.7, 1.8**
 
-- [ ] 3. Implement coroutine integration
+- [x] 3. Implement coroutine integration
 
-- [ ] 3.1 Create coroutine tracing utilities
+
+
+
+- [x] 3.1 Create coroutine tracing utilities
+
+
   - Implement wrapSuspend extension function for LatencyTrace
   - Create TraceContext coroutine context element
   - Add withTrace scope extension for context propagation
@@ -83,7 +88,9 @@
   - **Property 12: Nested spans maintain parent-child relationships**
   - **Validates: Requirements 2.1, 2.5**
 
-- [ ] 3.3 Implement trace context management
+- [x] 3.3 Implement trace context management
+
+
   - Create TraceContextHolder with ThreadLocal storage
   - Add context propagation for nested async operations
   - Handle disabled/unsampled trace scenarios
